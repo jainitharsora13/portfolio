@@ -1,0 +1,41 @@
+Dr. JAINIT HARSORA
++1 (551)-229-7287 | jainitharsora11@gmail.com | LinkedIn: https://www.linkedin.com/in/dr-jainit-harsora-8a52071a2/
+
+WORK EXPERIENCE
+
+Summit Human Capital, Richmond, Virginia                                March 2023 – Current
+Sr. Data Engineer
+- Led the migration and operation of Home Energy Reports (HER) ETL/ELT data pipelines, transitioning from on-prem SQL and Hadoop systems to AWS cloud-native Spark architecture, improving scalability and performance.
+- Designed and orchestrated event-driven data workflows for HER processing using AWS Step Functions, Lambda, EMR (PySpark), and automated email alerts to act quickly upon batch failures and troubleshooting.
+- Optimized and load-tested AWS RDS workloads for HER analytics by tuning database parameters and capacity settings, improving throughput, autoscaling behavior, and system stability under peak load by about 60 percent.
+- Designed an agentic data validation system using RAG and LLM-based reasoning to contextualize validation failures against historical baselines and business rules, with human-in-the-loop controls for safety.
+- Managed infrastructure-as-code and platform operations using Terraform / TFE, with Concourse pipelines (via fly CLI) supporting automated provisioning, migrations, and secure access management of Vault variables.
+- Implemented cross-schema inference via Foreign Data Wrapper to promote processed data from stage to core.
+- Designed on-prem to on-cloud migration architectures and led POCs to benchmark performance, cost trade-offs, and scalability, informing production design decisions.
+
+Terazo, Richmond, Virginia                                             July 2019 – Jan 2023
+Data Engineer
+- Designed and delivered cloud-based omnichannel platforms, integrating conversational chatbots and contact center systems (Twilio Flex, Google Dialogflow) to support large-scale non-emergency operations.
+- Developed real-time, event-driven data pipelines to support public health initiatives, including a Spark Streaming–based monitoring system that identified temperature anomalies in COVID-19 vaccine refrigeration.
+- Architected an enterprise data lineage and governance pipeline, capturing Spark and Databricks transformation metadata via Spline, persisting lineage in Cosmos DB, and integrating with Collibra to support compliance.
+
+Capital One, Richmond, Virginia (Via Pro-Tek Consulting)                March 2018 – July 2019
+Data Engineer/Systems Engineer
+- Developed Spark Applications and Custom Components using Python and Scala for Archive Data Migration Project, migrating over 500k files from a Legacy System to a cloud-based Analyst Workstation using AWS.
+
+SKILLS
+Programming Languages: Python, SQL, Scala, Bash
+Big Data: Spark, Databricks, Kafka, Hudi, Spline, Airflow, Hadoop, Stonebranch UAC, Informatica, Hana
+AI Tools: GitHub Co-Pilot, LLMs - OpenAI GPT-4o, Google Gemini, LangChain, LlamaIndex, Chroma, Zapier
+AWS: S3, EMR, Bedrock, Lambda, Step Functions, RDS, Lake Formation, Glue, Event Bridge, Athena, DMS
+Azure: Blob Storage, ADLS, Service Bus, Function App, ADF, Logic App, Cosmos DB, Event Hub, SQL, Power BI
+Databases: SSMS, PostgreSQL, Snowflake, HBase, Cassandra, MongoDB
+DevOps & CI/CD: Git, Terraform, Docker, GitHub Actions, Kubernetes, Bitbucket
+
+EDUCATION
+Judson University, Elgin, IL - GPA 3.8/4                       Graduated May 2024
+Doctor of Education in Computer Science
+Dissertation: Innovative Learning Strategies: Enhancing Technical Skills & Prof. Communication in Higher Education.
+
+Stevens Institute of Technology, Hoboken, NJ - GPA 3.4/4         Graduated December 2017
+Master of Engineering in Engineering Management & Graduate Certification in Data Exploration and Visualization

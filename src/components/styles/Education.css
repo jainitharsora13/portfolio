@@ -1,0 +1,199 @@
+/* Education styles (mirrors Career) */
+.education-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  place-items: center;
+  justify-content: center;
+  position: relative;
+  opacity: 1;
+  height: auto;
+  margin: auto;
+  margin-bottom: 250px;
+  padding: 120px 0px;
+}
+
+.education-section h2 {
+  font-size: 70px;
+  line-height: 70px;
+  font-weight: 400;
+  text-align: center;
+  background: linear-gradient(0deg, #0d9488, #ffffff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  margin-top: 50px;
+  margin-bottom: 60px;
+  position: relative;
+}
+
+.education-section h2>span {
+  font-family: "Geist", sans-serif;
+  font-weight: 300;
+}
+
+.education-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin: 0px auto;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.education-info {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin: 0px auto;
+  width: 100%;
+}
+
+.education-info-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.education-info-in {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 40%;
+  gap: 20px;
+}
+
+.education-role {
+  flex: 1 1 auto;
+}
+
+.education-dates {
+  flex: 0 0 160px;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.education-dates span {
+  display: block;
+  font-size: 18px;
+  margin: 0;
+  line-height: 1.1;
+  font-weight: 400;
+  color: var(--accentColor);
+}
+
+.education-dates .date-start {
+  margin-bottom: 6px;
+}
+
+.education-desc {
+  width: 55%;
+}
+
+.education-desc p.education-point {
+  margin: 0 0 12px 0;
+  font-size: 18px;
+  font-weight: 300;
+  color: #cfcfcf;
+  line-height: 1.5;
+}
+
+.education-info h4 {
+  font-size: 33px;
+  line-height: 30px;
+  letter-spacing: 0.8px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.education-info h5 {
+  font-weight: 400;
+  letter-spacing: 0.7px;
+  font-size: 20px;
+  text-transform: capitalize;
+  margin: 10px 0px;
+  color: var(--accentColor);
+}
+
+.education-timeline {
+  position: absolute;
+  top: -50px;
+  left: 50%;
+  transform: translateX(10000%);
+  width: 0;
+  height: 100%;
+  background: transparent;
+  background-image: none;
+  max-height: 0%;
+}
+
+.education-dot { display: none; }
+
+@media only screen and (max-width: 1400px) {
+  .education-section h2 { font-size: 50px; line-height: 50px; }
+  .education-info h4 { font-size: 22px; line-height: 24px; width: 180px; }
+  .education-info h5 { font-size: 17px; }
+  .education-info-in { width: 45%; gap: 20px; }
+  .education-info-box p { width: 45%; }
+}
+
+@media only screen and (max-width: 1025px) {
+  .education-dates { flex: 0 0 160px; text-align: right; display: flex; flex-direction: column; align-items: flex-end; align-self: flex-start; padding-top: 6px; }
+  .education-dates span { display: block; font-size: 18px; margin: 0; line-height: 1.1; font-weight: 400; color: var(--accentColor); }
+  .education-dates .date-start { margin-bottom: 4px; }
+  .education-container { width: calc(100% - 25px); }
+}
+
+@media only screen and (max-width: 600px) {
+  .education-section { padding-top: 90px; margin-top: -70px; align-items: start; place-items: inherit; justify-content: left; }
+  .education-info-in, .education-desc { padding-left: 5%; }
+  .education-section h2 { font-size: 45px; line-height: 45px; margin-top: 0; }
+}
+
+/* Hats row under heading */
+.education-hats {
+  display: flex;
+  gap: 48px;
+  justify-content: center;
+  align-items: center;
+  margin: -10px 0 28px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.hat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: transparent;
+  box-shadow: none;
+}
+
+.hat-img {
+  width: 84px;
+  height: auto;
+  display: block;
+  background: transparent;
+  mix-blend-mode: multiply;
+}
+
+.hat-label {
+  margin-top: 8px;
+  font-size: 14px;
+  color: var(--muted-text, #8b99a6);
+}
+
+@media only screen and (max-width: 768px) {
+  .education-hats { gap: 24px; }
+  .hat-img { width: 64px; }
+}
+
